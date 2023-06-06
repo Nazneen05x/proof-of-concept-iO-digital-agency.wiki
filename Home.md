@@ -7,7 +7,7 @@
 * [Testen 🔗](https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/wiki/Testen-%F0%9F%94%97)
 
 
-![image](https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/41dc3dc9-068d-4c7b-9aa3-b785efe64f9f)
+<img width="600" alt="" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/41dc3dc9-068d-4c7b-9aa3-b785efe64f9f">
 
 
 ## Definitions of done ✅
