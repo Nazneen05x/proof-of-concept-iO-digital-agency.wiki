@@ -6,4 +6,10 @@
 * [Integreren ⚙️](https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/wiki/Integreren-%E2%9A%99%EF%B8%8F)
 * [Testen 🔗](https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/wiki/Testen-%F0%9F%94%97)
 
+
 ![image](https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/41dc3dc9-068d-4c7b-9aa3-b785efe64f9f)
+
+
+## Definitions of done ✅
+* Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je werk gedocumenteerd in de Readme en Wiki
+
