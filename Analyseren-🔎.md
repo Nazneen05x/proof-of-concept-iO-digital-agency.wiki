@@ -7,5 +7,6 @@
 `In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voeren.`
 ## Briefing 🗣️
 ## Debriefing ✍️
+## Project-board 📋
 
 ## WEEK 2 - 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
