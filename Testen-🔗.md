@@ -5,6 +5,12 @@
 
 ## Responsive (mobile first📱/desktop💻)
 
+<img width="500" alt="Scherm­afbeelding 2023-06-23 om 08 23 33" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/bc61e9f3-5eaf-4c10-8512-07c401a28066">
+
+<img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 23 10" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/92c4dde0-be93-43a2-8ce9-841a5d040fe4">
+
+
+
 ## kleurencontrast 🌈
 <img width="700" alt="Scherm­afbeelding 2023-06-13 om 10 50 34" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/011bff6e-ba2a-4e29-801c-d63e06ec35a2">
 
@@ -16,3 +22,11 @@
 ##  WEEK 2: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
+
+## Accessibility
+<img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 10 25" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/ed8f7875-5413-4b13-b91d-a857cd6a1af7">
+
+
+## Performance 
+<img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 12 24" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/5f01077d-e25f-4e98-9480-c65dc76147ab">
+
