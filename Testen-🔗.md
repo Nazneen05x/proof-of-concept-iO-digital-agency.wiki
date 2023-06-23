@@ -35,3 +35,6 @@
 
 <img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 30 54" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/576d6375-4c0f-456a-8368-9a55a4ea5aab">
 
+<img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 35 08" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/8820c288-9054-4928-9509-84cabb84eff6">
+
+
