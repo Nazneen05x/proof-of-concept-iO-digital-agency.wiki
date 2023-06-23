@@ -5,7 +5,7 @@
 
 ## Responsive (mobile first📱/desktop💻)
 
-<img width="500" alt="Scherm­afbeelding 2023-06-23 om 08 23 33" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/bc61e9f3-5eaf-4c10-8512-07c401a28066">
+<img width="300" alt="Scherm­afbeelding 2023-06-23 om 08 23 33" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/bc61e9f3-5eaf-4c10-8512-07c401a28066">
 
 <img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 23 10" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/92c4dde0-be93-43a2-8ce9-841a5d040fe4">
 
