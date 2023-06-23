@@ -30,3 +30,8 @@
 ## Performance 
 <img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 12 24" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/5f01077d-e25f-4e98-9480-c65dc76147ab">
 
+## Toetsenbord test 👩🏾‍💻(tab) 
+
+
+<img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 30 54" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/576d6375-4c0f-456a-8368-9a55a4ea5aab">
+
