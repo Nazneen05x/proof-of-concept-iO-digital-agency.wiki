@@ -45,4 +45,10 @@ Vandaag ben ik begonnen met het stijlen van de inhoud wat ik tot nu toe heb geco
 
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
+## Woensdag 21/06/2023 ✍️ - Nazneen
+
+De opdrachtgever wilde graag animaties op de persoonlijk cv. Ik had als idee om de buttons van skills allemaal een animaties te gegeven. Helaas is dat idee niet gelukt, omdat ik kreeg een error in mijn Javascript code, dat mij niet lukte om op te lossen. Het is gelukt om een andere animatie te geven aan mijn skills button. De opdrachtgever vond het een leuke en grappige animatie.
+
 ## Animaties 🦾
+
+Bekijk hier de animatie: https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/blob/main/public/style.css#L98-L138
