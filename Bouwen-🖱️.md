@@ -13,6 +13,14 @@ Vandaag ben ik begonnen met het installeren van mijn werkomgeving, Zodat ik geli
 
 <img width="600" alt="Scherm­afbeelding 2023-06-06 om 17 53 18" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/7047d48b-d506-4b75-b964-779c0b2fbf88">
 
+## Woensdag 07/06/2023 ✍️ - Nazneen
+
+### Json file geïnstalleerd ⚙️
+
+Roelie heeft Maandag 6 juni 2023 een Json file ontvangen van de opdrachtgever. In de Json staat de informatie (Api) voor de persoonlijk cv. Roelie heeft mij geholpen om deze Json file te installeren.
+
+Bekijk hier de Json (api) file: https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/blob/main/beau-ter-ham.json
+
 
 ##  WEEK 2: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
