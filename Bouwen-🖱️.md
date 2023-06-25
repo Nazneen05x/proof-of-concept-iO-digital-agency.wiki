@@ -53,4 +53,4 @@ Bekijk de animatie live: https://spring-green-barnacle-tam.cyclic.app/
 
 ## Animaties 🦾
 
-Bekijk hier de animatie: https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/blob/main/public/style.css#L98-L138
+Bekijk hier de code: https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/blob/main/public/style.css#L98-L138
