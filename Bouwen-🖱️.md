@@ -49,7 +49,7 @@ Vandaag ben ik begonnen met het stijlen van de inhoud wat ik tot nu toe heb geco
 
 De opdrachtgever wilde graag animaties op de persoonlijk cv. Ik had als idee om de buttons van skills allemaal een animaties te gegeven. Helaas is dat idee niet gelukt, omdat ik kreeg een error in mijn Javascript code, dat mij niet lukte om op te lossen. Het is gelukt om een andere animatie te geven aan mijn skills button. De opdrachtgever vond het een leuke en grappige animatie.
 
-Bekijk de animatie live: https://spring-green-barnacle-tam.cyclic.app/
+Bekijk hier de animatie live: https://spring-green-barnacle-tam.cyclic.app/
 
 ## Animaties 🦾
 
