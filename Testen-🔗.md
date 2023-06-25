@@ -1,3 +1,6 @@
+# Testfase  🔗
+`In de testfase controleer je of jouw aanpassingen werken zoals bedoeld en pas je zo nodig jouw ontwerp of de code aan om te beantwoorden aan jouw bevindingen.`
+
 ## Definitions of done ✅
 * Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren
 
@@ -20,6 +23,8 @@
 
 
 ##  WEEK 2: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
+
+In week 2 heb ik niks gedaan betreft testen. Alleen kijken in mijn live link of ik alles goed heb gecodeerd, wat ik heb gecodeerd in mijn editor.
 
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
