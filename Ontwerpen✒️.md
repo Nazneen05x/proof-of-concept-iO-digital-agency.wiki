@@ -37,7 +37,7 @@
 <img width="632" alt="Scherm­afbeelding 2023-06-25 om 16 53 01" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/ee295e3c-4f40-462f-9607-74a2559594ad">
 
 ## Donderdag 15/06/2023 ✍️ - Nazneen
-## ✨Figma Ontwerp✨
+## ✨Figma Ontwerp - voorblad✨
 
 
 <img width="572" alt="Scherm­afbeelding 2023-06-25 om 22 47 52" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/b2baf28e-60ac-468e-a374-a9bd10d06888">
