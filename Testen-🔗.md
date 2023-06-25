@@ -43,3 +43,10 @@ In week 2 heb ik niks gedaan betreft testen. Alleen kijken in mijn live link of 
 <img width="700" alt="Scherm­afbeelding 2023-06-23 om 08 35 08" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/8820c288-9054-4928-9509-84cabb84eff6">
 
 ## Screen Reader test 💻🖥️
+
+<img width="500" alt="Scherm­afbeelding 2023-06-23 om 08 37 32" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/9b4a6779-f367-48eb-9810-ee9e6f228a62">
+
+<img width="500" alt="Scherm­afbeelding 2023-06-23 om 08 37 47" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/5672f558-76b3-42fc-8fe1-d4a5e8ed636e">
+
+<img width="500" alt="Scherm­afbeelding 2023-06-23 om 08 39 43" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/569ffd4e-a399-4597-a1d7-f82ce34b356c">
+
