@@ -20,5 +20,7 @@
 
 ## Woensdag 14/06/2023 ✍️ - Nazneen
 
+## Woensdag 15/06/2023 ✍️ - Nazneen
+
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 ## Woensdag 21/06/2023 ✍️ - Nazneen
