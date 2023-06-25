@@ -1,3 +1,5 @@
+`# Op deze pagina kun je mijn gegeven issues zien en lezen.`
+
 # My First Chatroom
 
 ## 🗣Gegeven feedback:
