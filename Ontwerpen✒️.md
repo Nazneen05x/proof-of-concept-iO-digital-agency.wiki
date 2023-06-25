@@ -45,6 +45,6 @@
 
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 ## Woensdag 21/06/2023 ✍️ - Nazneen
-## ✨Figma Ontwerp - card✨
+## ✨Figma Ontwerp - card - project/work ecperience✨
 <img width="400" alt="Scherm­afbeelding 2023-06-25 om 22 48 47" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/a2057243-42ed-48f5-a99f-b7a4bd2b091b">
 
