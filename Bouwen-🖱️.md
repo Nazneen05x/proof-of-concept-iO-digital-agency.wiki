@@ -21,6 +21,9 @@ Roelie heeft Maandag 6 juni 2023 een Json file ontvangen van de opdrachtgever. I
 
 Bekijk hier de Json (api) file: https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/blob/main/beau-ter-ham.json
 
+##  07/06/2023 - 09/06/2023 - 11/06/2023  ✍️ - Nazneen
+
+Deze drie dagen was ik bezig met alle inhoud (core functionality) erin te zetten van de Api. 
 
 ##  WEEK 2: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
