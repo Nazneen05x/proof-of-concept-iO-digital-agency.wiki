@@ -14,7 +14,10 @@ Tobias:
 
 <img width="900" alt="Scherm­afbeelding 2023-06-25 om 23 23 19" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/bd7dd8ba-5699-4fd7-8ab8-017bea746693">
 
+Youssara:
+> Bekijk hier de issues: https://github.com/zombie0youssra/visual-chatroom/issues/4
 
+<img width="900" alt="Scherm­afbeelding 2023-06-25 om 23 25 09" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/284feea8-3279-4e0e-aa38-3fa7881e88c8">
 
 # Sprint 12 (proof-of-concept-iO-digital-agency)
 
