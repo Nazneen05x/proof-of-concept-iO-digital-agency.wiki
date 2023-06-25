@@ -3,7 +3,7 @@
 
 ##  WEEK 1: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
-# Voorbeeld Cv 👤
+## Voorbeeld Cv 👤
 
 <img width="400" alt="Scherm­afbeelding 2023-06-25 om 15 25 32" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/e184cec9-4e30-4e74-bd37-e93538447592">
 
