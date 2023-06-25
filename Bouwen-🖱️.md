@@ -23,13 +23,27 @@ Bekijk hier de Json (api) file: https://github.com/Nazneen05x/proof-of-concept-i
 
 ##  07/06/2023 - 09/06/2023 - 11/06/2023  ✍️ - Nazneen
 
-Deze drie dagen was ik bezig met alle inhoud (core functionality) erin te zetten van de Api. 
+Deze drie dagen was ik bezig met de inhoud (core functionality) erin te zetten van de Api. 
 
 <img width="700" alt="Scherm­afbeelding 2023-06-25 om 21 47 32" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/f5e967e6-8893-42e2-b1c9-0db7788f39fe">
 
 
 
 ##  WEEK 2: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
+
+## Dinsdag 13/06/2023 ✍️ - Nazneen
+
+Vandaag ben ik begonnen met het stijlen van de inhoud wat ik tot nu toe heb gecodeerd. Morgen heb ik een feedbackmoment en rondleiding bij de opdrachtgever.
+
+<img width="300" alt="" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/78546f88-4e0d-41ad-9fc4-3c680e730872">
+
+<img width="300" alt="" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/bd02ccca-dcc8-4731-949a-f1fefb4571d5">
+
+<img width="300" alt="" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/a2e7047f-a06a-4fea-9ae7-07e016e5f91a">
+
+
+
+
 
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
