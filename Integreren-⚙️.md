@@ -10,7 +10,7 @@
 ## Dinsdag 06/06/2023 ✍️ - Nazneen
 
 ## Cyclic.sh 👩🏾‍💻
-Bekijk hier ons website:https://spring-green-barnacle-tam.cyclic.app/
+Bekijk hier de persoonlijk cv website:https://spring-green-barnacle-tam.cyclic.app/
 
 ## WEEK 2 - 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
