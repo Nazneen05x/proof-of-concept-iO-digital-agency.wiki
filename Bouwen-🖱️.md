@@ -25,6 +25,10 @@ Bekijk hier de Json (api) file: https://github.com/Nazneen05x/proof-of-concept-i
 
 Deze drie dagen was ik bezig met alle inhoud (core functionality) erin te zetten van de Api. 
 
+<img width="700" alt="Scherm­afbeelding 2023-06-25 om 21 47 32" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/f5e967e6-8893-42e2-b1c9-0db7788f39fe">
+
+
+
 ##  WEEK 2: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
