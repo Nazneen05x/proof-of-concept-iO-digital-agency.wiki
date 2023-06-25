@@ -54,6 +54,7 @@ Bekijk hier de animatie live: https://spring-green-barnacle-tam.cyclic.app/
 ## Animaties 🦾
 
 .clrdarkpurple {
+
     background-color: var(--clr-darkpurple);
     color: white;
     position: relative;
