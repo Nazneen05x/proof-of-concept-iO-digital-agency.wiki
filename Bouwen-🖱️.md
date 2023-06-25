@@ -43,8 +43,6 @@ Vandaag ben ik begonnen met het stijlen van de inhoud wat ik tot nu toe heb geco
 
 
 
-
-
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
 ## Animaties 🦾
