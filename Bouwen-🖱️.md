@@ -15,7 +15,7 @@ Vandaag ben ik begonnen met het installeren van mijn werkomgeving, Zodat ik geli
 
 ## Woensdag 07/06/2023 ✍️ - Nazneen
 
-### Json file geïnstalleerd ⚙️
+### Json file installeren ⚙️
 
 Roelie heeft Maandag 6 juni 2023 een Json file ontvangen van de opdrachtgever. In de Json staat de informatie (Api) voor de persoonlijk cv. Roelie heeft mij geholpen om deze Json file te installeren.
 
