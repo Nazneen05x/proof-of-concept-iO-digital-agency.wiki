@@ -3,6 +3,8 @@
 
 ##  WEEK 1: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 
+## Maandag 05/06/2023 ✍️ - Nazneen
+
 ## Voorbeeld Cv 👤
 
 <img width="400" alt="Scherm­afbeelding 2023-06-25 om 15 25 32" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/e184cec9-4e30-4e74-bd37-e93538447592">
@@ -13,5 +15,9 @@
 
 
 ##  WEEK 2: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
+
+## Maandag 12/06/2023 ✍️ - Nazneen
+
+## Woensdag 14/06/2023 ✍️ - Nazneen
 
 ##  WEEK 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
