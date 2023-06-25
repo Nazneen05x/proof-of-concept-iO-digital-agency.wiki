@@ -13,6 +13,20 @@ Maandag 5 juni 2023 om 13:30, een online (meeting) briefing met de opdrachtgever
 
 
 ## Debriefing ✍️
+
+Dit is ons geschreven debriefing voor onze opdrachtgever iO-digital.`De geschreven debriefing is goedgekeurd door de opdrachtgever.`
+
+<img width="462" alt="Scherm­afbeelding 2023-06-25 om 20 39 21" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/32b49599-0c9f-4bf2-a2d8-f544604e80ef">
+
+<img width="456" alt="Scherm­afbeelding 2023-06-25 om 20 39 36" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/f4a82e9c-efad-41ed-b600-c8318ec704cc">
+
+<img width="400" alt="Scherm­afbeelding 2023-06-25 om 20 45 38" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/213b9072-77c9-4bed-8d63-9443854a496e">
+
+
+
 ## Project-board 📋
 
+> Bekijk hier mijn project board (planning) voor deze sprint: https://github.com/users/Nazneen05x/projects/7 
+
 ## WEEK 2 - 3: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
+ Ik heb deze twee weken niks gedaan voor de Analysefase 🕵🏾‍♀️. Alleen nieuwe isseus geplaatst in mijn project board en isseus gesloten.
