@@ -53,4 +53,52 @@ Bekijk de animatie live: https://spring-green-barnacle-tam.cyclic.app/
 
 ## Animaties 🦾
 
-Bekijk hier de code: https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/blob/main/public/style.css#L98-L138
+.clrdarkpurple {
+    background-color: var(--clr-darkpurple);
+    color: white;
+    position: relative;
+    animation-name: example;
+    animation-duration: 4s;
+
+
+}
+
+
+@keyframes example {
+    0% {
+        background-color: red;
+        left: 0px;
+        top: 0px;
+    }
+
+
+    25% {
+        background-color: yellow;
+        left: 200px;
+        top: 0px;
+    }
+
+
+    50% {
+        background-color: blue;
+        left: 200px;
+        top: 200px;
+    }
+
+
+    75% {
+        background-color: green;
+        left: 0px;
+        top: 200px;
+    }
+
+
+    100% {
+        background-color: red;
+        left: 0px;
+        top: 0px;
+    }
+}
+
+
+
