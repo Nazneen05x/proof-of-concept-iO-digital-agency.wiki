@@ -7,6 +7,11 @@
 ##  WEEK 1: PROOF-OF-CONCEPT-IO-DIGITAL-AGENCY 👥
 > In de sprint Proof of Concept ga je een opdrachtgever helpen met een data-driven online concept. In deze mini-meesterproef laat je zien wat jij kan bereiken in 3 weken. Pas daarbij alle opgedane kennis en vaardigheden toe die je in semester 1 én semester 2 heb opgedaan.
 ## Briefing 🗣️
+Maandag 5 juni 2023 om 13:30, een online (meeting) briefing met de opdrachtgever en twee andere studenten (Roelie, Badr). Tijdens de briefing hadden we een korte pitch over het bedrijf en uitleg (informatie) over de opdracht die we moeten maken. De opdracht is om een persoonlijk cv te maken in webpagina vorm.
+
+<img width="400" alt="" src="https://github.com/Nazneen05x/proof-of-concept-iO-digital-agency/assets/112861261/a11aeac7-db3a-4f22-8050-d1eeedd56577">
+
+
 ## Debriefing ✍️
 ## Project-board 📋
 
